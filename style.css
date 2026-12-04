@@ -27,4 +27,9 @@ footer{margin-top:48px;color:var(--muted);font-size:14px}
 .videos video{display:block;width:100%;max-width:260px;margin:0 auto;border-radius:16px;border:1px solid var(--line);background:#000}
 .videos figcaption{font-size:14px;color:var(--muted);margin-top:6px;text-align:center}
 .links{display:flex;gap:16px;flex-wrap:wrap;padding:0;list-style:none}
+.get{margin:10px 0 0}
+.get a{display:inline-block;padding:8px 16px;border-radius:999px;background:var(--accent);color:var(--bg);font-weight:600;font-size:15px;text-decoration:none}
+.faq details{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin:8px 0}
+.faq summary{cursor:pointer;font-weight:600}
+.faq p{margin:8px 0 2px}
 [hidden]{display:none !important}
